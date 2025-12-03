@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="school.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200
+;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,
+600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+   <nav>
+        <a href="school.htmls" class="logo"><img src="logo.png" alt=""></a>
+    
+        <div class="nav_links" id="Menu">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Contact Us</a></li>
+        </ul>
+        </div>
+         <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+    <div class="textbox">
+          <h1>Welcome To My Portfolio</h1>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione doloremque, illo 
+            saepe tempora, officiis ab in quisquam maiores assumenda, totam vitae culpa eum adipisci
+             voluptas excepturi necessitatibus. Eos, aliquid pariatur.</p>
+              <a href="">Visit To Know More</a>
+    </div>
+    </section>
+    
+    <section class="course">
+      <h1>Projects I've Worked On</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+       <div class="row">
+        <div class="proj">
+            <img src="istockweb.jpg" alt="">
+            <h3>The Pattern Project</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi nulla officia architecto nos
+                trum sapiente molestias, fuga repellat cum dignissimos voluptatum illum a
+            </p>
+        </div>
+        <div class="proj">
+            <img src="istockvs.jpg" alt="">
+            <h3>The Pattern Project</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi nulla officia architecto nos
+                trum sapiente molestias, fuga repellat cum dignissimos voluptatum illum a
+            </p>
+        </div>
+        <div class="proj">
+            <img src="istockt.jpg" alt="">
+            <h3>The Pattern Project</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi nulla officia architecto nos
+                trum sapiente molestias, fuga repellat cum dignissimos voluptatum illum a
+            </p>
+        </div>
+       </div>
+    </section>
+    <script>
+       var Menu = document.getElementById("Menu");
+       function showMenu(){
+        Menu.style.right = "0"
+       }
+       function hideMenu(){
+        Menu.style.right ="-200px"
+       }
+       
+    </script>
+</body>
+</html>
